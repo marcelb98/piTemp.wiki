@@ -4,3 +4,6 @@ piTemp is a small project to read, save and access temperatures, which are measu
 
 Principally piTemp should run on every Linux-system on which at least one DS1820-sensor is connected.
 Instructions on setting up your Raspi could be found under [Hardware](Hardware).
+
+## Contributions
+Contributions to piTemp are very welcome. Feel free to create issues or pull requests.
